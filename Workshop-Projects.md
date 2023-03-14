@@ -36,7 +36,7 @@ This project will be led by David Eisenbud (UC Berkeley), whose recent work with
 ### Valuations.
 This project will be led by Michael Burr (Clemson). Several existing M2 development groups (SubalgebraBases, Tropical) are interested in adding support for valuations to their packages. The goal of this group is to design and begin implementation of a M2 package for valuations that would be flexible enough for use in other packages.
 
-#### References
+## References
 
 [1] Dao, H., and Eisenbud, D. (2022). Linearity of free resolutions of monomial ideals.
 Research in the Mathematical Sciences, 9(2), 1–15.
