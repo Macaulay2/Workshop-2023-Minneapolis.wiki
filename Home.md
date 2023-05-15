@@ -6,4 +6,4 @@ The box on the right lists the pages --- use that to navigate. Note that as a me
 
 There are also various useful resources on the [M2 repository wiki](https://github.com/Macaulay2/M2/wiki), such as:
 - [Git Cheat Sheet](https://github.com/Macaulay2/M2/wiki/Git-for-Workshop-participants)
-- [Zulip Guide]
+- [Zulip Guide](https://github.com/Macaulay2/M2/wiki/Zulip-Guide)
