@@ -16,7 +16,12 @@ you should see a message like "Hi <username>! You've successfully authenticated.
 ```bash
 git clone git@github.com:Macaulay2/Workshop-2023-Minneapolis.git 
 ```
-At the workshop, each group will work on a separate branch of this repository.
+At the workshop, each group will work on a separate branch of this repository, so you will run a command like:
+```bash
+git checkout [project-branch-name]
+```
+
+You can see all project branches [here](https://github.com/Macaulay2/Workshop-2023-Minneapolis/branches).
 
 ### II. Install Macaulay2
 
