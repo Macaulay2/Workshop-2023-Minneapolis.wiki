@@ -2,115 +2,136 @@ Here is a tentative list of project members. You may move to a different project
 
 ### A1-Brouwer Degrees
 
-First Name | Last Name
--- | --
-Frenly | Espino
-Nikita | Borisov
-Thomas | Brazelton
-Tom | Han
-Tom | Hagedorn
-Jordy | Lopez Garcia
-Joel | Louwsma
-Gabriel | Ong
+**Leader: Thomas Brazelton (UPenn)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Nikita | Borisov | University of Pennsylvania | Graduate Student
+Frenly | Espino | University of Pennsylvania | Graduate Student
+Tom | Hagedorn | The College of New Jersey | Professor
+Tom | Han | University of Pennsylvania | Graduate Student
+Jordy | Lopez Garcia | Texas A&M University | Graduate Student
+Joel | Louwsma | Niagara University | Professor
+Gabriel | Ong | Bowdoin College | Undergraduate Student
+
+
 
 ### Alternating Sign Matrix Varieties
 
-First Name | Last Name
--- | --
-Shelby | Cox
-Robbie | Angarone
-Joe | McDonough
-Ayah | Almousa
-Daoji | Huang
-Shiliang | Gao
-Tricia | Klein
-Pooja | Joshi
-Adam | LaClair
-Yuyuan | Luo
+**Leaders: Ayah Almousa (UMN) and Patricia Klein (Texas A&M)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Robbie | Angarone | UMN | Graduate Student
+Shelby | Cox | University of Michigan | Graduate Student
+Shiliang | Gao | UIUC | Graduate Student
+Daoji | Huang | UMN | Postdoc
+Pooja | Joshi | Texas A&M | Graduate Student
+Adam | LaClair | Purdue University | Graduate Student
+Yuyuan | Luo | MIT | Undergraduate Student
+Joe | McDonough | UMN | Graduate Student
+
+
 
 ### Brackets and projective geometry
 
-First Name | Last Name
--- | --
-Jack | Kendrick
-Timothy | Duff
-Michael | Zeng
-Tori | Braun
-Joy | Zhang
-Colin | Alstad
-Dalton | Bidleman
+**Leader: Tim Duff (Washington)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Colin | Alstad | Clemson University | Graduate Student
+Dalton | Bidleman | Auburn University | Graduate Student
+Jack | Kendrick | University of Washington | Graduate Student
+Michael | Zeng | University of Pennsylvania | Undergraduate Student
+Joy | Zhang | Cornell | Graduate Student
+
+
 
 ### Calculations in prime characteristic
 
-First Name | Last Name
--- | --
-Moty | Katzman
-Anna | Brosowsky
-Havi | Ellers
-Swaraj | Pande
-Austyn | Simpson
-Jiamin | Li
-Pedro | Teixeira
-Antsa Tantely | Rakotondrafara
+**Leader: Moty Katzman (Sheffield)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Anna | Brosowsky | University of Michigan | Graduate Student
+Havi | Ellers | University of Michigan | Graduate Student
+Moty | Katzman | University of Sheffield | Professor
+Jiamin | Li | University of Illinois at Chicago | Graduate Student
+Swaraj | Pande | University of Michigan | Graduate Student
+Antsa Tantely Fandresena | Rakotondrafara | Clemson University | Graduate Student
+Austyn | Simpson | University of Michigan | Postdoc
+Pedro | Teixeira | Knox College | Professor
+
+
 
 ### Matrix Factorizations and Dold-Puppe extensions
 
-First Name | Last Name
--- | --
-Maya | Banks
-Tim | Tribone
-Juan | Ramirez
-Keller | VandeBogert
-Jacob | Zoromski
-David | Favero
-Matthew | Faust
-Michael | DeBellevue
+**Leader: Keller VandeBogert (Notre Dame)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Maya | Banks | University of Wisconsin - Madison | Graduate Student
+Michael | DeBellevue | Syracuse University | Postdoc
+Matthew | Faust | Texas A&M University | Graduate Student
+David | Favero | UMN | Professor
+Juan | Ramirez | University of Notre Dame | Graduate Student
+Tim | Tribone | University of Utah | Postdoc
+Jacob | Zoromski | University of Notre Dame | Graduate Student
 
 ### Differential modules and toric BGG
 
-First Name | Last Name
--- | --
-Jay | Yang
-Andrew | Tawfeek
-Tara | Gomes
-Pouya | Layeghi
-Eduardo | Torres Davila
-Sasha | Zotine
-Michael | Brown
-Prashanth | Sridhar
+**Leader: Michael Brown (Auburn)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Tara | Gomes | UMN | Graduate Student
+Pouya | Layeghi | UMN | Graduate Student
+Prashanth | Sridhar | Auburn University | Postdoc
+Andrew | Tawfeek | University of Washington | Graduate Student
+Eduardo | Torres Davila | UMN | Graduate Student
+Jay | Yang | Washington University in St. Louis | Postdoc
+Sasha | Zotine | Queen's University | Graduate Student
+
+
 
 ### InvariantRing 2+
 
-First Name | Last Name
--- | --
-Francesca | Gandini
-Casey | Hill
-Patty | Commins
-Miranda | Moore
-Anastasia | Nathanson
-Sasha | Pevzner
+**Leaders: Francesca Gandini (Primorska/St. Olaf) and Sasha Pevzner (UMN)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Patty | Commins | UMN | Graduate Student
+Francesca | Gandini | University of Primorska and St. Olaf College | Postdoc
+Casey | Hill | University of Kentucky | Graduate Student
+Miranda | Moore | UMN | Graduate Student
+Anastasia | Nathanson | UMN | Graduate Student
+
 
 ### Structure of infinite resolutions
 
-First Name | Last Name
--- | --
-Aleksandra (Ola) | Sobieska
-Julie | Geraci
-Deepak | Sireeshan
-Teresa | Yu
-Abraham | Pascoe
-David | Eisenbud
-Christopher | O'Neill
-Ritvik | Ramkumar
+**Leader: David Eisenbud (Berkeley)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Julie | Geraci | University of Nebraska-Lincoln | Graduate Student
+Christopher | O'Neill | San Diego State University | Professor
+Abraham | Pascoe | University of Kansas | Graduate Student
+Ritvik | Ramkumar | Cornell University | Postdoc
+Deepak | Sireeshan | University of Missouri, Kansas City | Graduate Student
+Aleksandra (Ola) | Sobieska | University of Wisconsin - Madison | Postdoc
+Teresa | Yu | University of Michigan | Graduate Student
+
 
 ### Valuations
 
-First Name | Last Name
--- | --
-Courtney | George
-Oliver | Clarke
-Thomas | Yahl
-Michael | Byrd
-Michael | Burr
-Ethan | Partida
-Sean | Grate
+**Leader: Michael Burr (Clemson)**
+
+First Name | Last Name | Institution | Status
+-- | -- | -- | --
+Michael | Byrd | Clemson University | Graduate Student
+Oliver | Clarke | University of Edinburgh | Postdoc
+Courtney | George | University of Kentucky | Graduate Student
+Sean | Grate | Auburn University | Graduate Student
+Ethan | Partida | Brown | Graduate Student
+Thomas | Yahl | Texas A&M University | Graduate Student
+
