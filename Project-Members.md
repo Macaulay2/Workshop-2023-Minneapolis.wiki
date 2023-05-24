@@ -101,7 +101,6 @@ Sasha | Zotine | Queen's University | Graduate Student
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Patty | Commins | UMN | Graduate Student
-Francesca | Gandini | University of Primorska and St. Olaf College | Postdoc
 Casey | Hill | University of Kentucky | Graduate Student
 Miranda | Moore | UMN | Graduate Student
 Anastasia | Nathanson | UMN | Graduate Student
