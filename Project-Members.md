@@ -55,7 +55,6 @@ First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Anna | Brosowsky | University of Michigan | Graduate Student
 Havi | Ellers | University of Michigan | Graduate Student
-Moty | Katzman | University of Sheffield | Professor
 Jiamin | Li | University of Illinois at Chicago | Graduate Student
 Swaraj | Pande | University of Michigan | Graduate Student
 Antsa Tantely Fandresena | Rakotondrafara | Clemson University | Graduate Student
