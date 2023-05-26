@@ -95,7 +95,7 @@ Sasha | Zotine | Queen's University | Graduate Student
 
 ### InvariantRing 2+
 
-**Leaders: Francesca Gandini (Primorska/St. Olaf) and Sasha Pevzner (UMN)**
+**Leaders: Francesca Gandini (Primorska/St. Olaf)**
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
@@ -103,6 +103,7 @@ Patty | Commins | UMN | Graduate Student
 Casey | Hill | University of Kentucky | Graduate Student
 Miranda | Moore | UMN | Graduate Student
 Anastasia | Nathanson | UMN | Graduate Student
+Sasha | Pevzner | UMN | Graduate Student
 
 
 ### Structure of infinite resolutions
