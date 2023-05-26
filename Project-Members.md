@@ -23,8 +23,8 @@ Gabriel | Ong | Bowdoin College | Undergraduate Student
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Robbie | Angarone | UMN | Graduate Student
-Shelby | Cox | University of Michigan | Graduate Student
 Shiliang | Gao | UIUC | Graduate Student
+Courtney | George | University of Kentucky | Graduate Student
 Daoji | Huang | UMN | Postdoc
 Pooja | Joshi | Texas A&M | Graduate Student
 Adam | LaClair | Purdue University | Graduate Student
@@ -129,7 +129,7 @@ First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Michael | Byrd | Clemson University | Graduate Student
 Oliver | Clarke | University of Edinburgh | Postdoc
-Courtney | George | University of Kentucky | Graduate Student
+Shelby | Cox | University of Michigan | Graduate Student
 Sean | Grate | Auburn University | Graduate Student
 Ethan | Partida | Brown | Graduate Student
 Thomas | Yahl | Texas A&M University | Graduate Student
