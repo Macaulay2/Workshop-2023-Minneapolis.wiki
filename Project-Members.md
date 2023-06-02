@@ -69,10 +69,10 @@ Pedro | Teixeira | Knox College | Professor
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
-Maya | Banks | University of Wisconsin - Madison | Graduate Student
 Michael | DeBellevue | Syracuse University | Postdoc
 Matthew | Faust | Texas A&M University | Graduate Student
 David | Favero | UMN | Professor
+Sasha | Pevzner | UMN | Graduate Student
 Juan | Ramirez | University of Notre Dame | Graduate Student
 Tim | Tribone | University of Utah | Postdoc
 Jacob | Zoromski | University of Notre Dame | Graduate Student
@@ -83,6 +83,7 @@ Jacob | Zoromski | University of Notre Dame | Graduate Student
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
+Maya | Banks | University of Wisconsin - Madison | Graduate Student
 Tara | Gomes | UMN | Graduate Student
 Pouya | Layeghi | UMN | Graduate Student
 Prashanth | Sridhar | Auburn University | Postdoc
@@ -90,8 +91,6 @@ Andrew | Tawfeek | University of Washington | Graduate Student
 Eduardo | Torres Davila | UMN | Graduate Student
 Jay | Yang | Washington University in St. Louis | Postdoc
 Sasha | Zotine | Queen's University | Graduate Student
-
-
 
 ### InvariantRing 2+
 
@@ -103,7 +102,6 @@ Patty | Commins | UMN | Graduate Student
 Casey | Hill | University of Kentucky | Graduate Student
 Miranda | Moore | UMN | Graduate Student
 Anastasia | Nathanson | UMN | Graduate Student
-Sasha | Pevzner | UMN | Graduate Student
 
 
 ### Structure of infinite resolutions
