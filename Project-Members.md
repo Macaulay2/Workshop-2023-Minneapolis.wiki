@@ -89,7 +89,6 @@ Pouya | Layeghi | UMN | Graduate Student
 Prashanth | Sridhar | Auburn University | Postdoc
 Andrew | Tawfeek | University of Washington | Graduate Student
 Eduardo | Torres Davila | UMN | Graduate Student
-Jay | Yang | Washington University in St. Louis | Postdoc
 Sasha | Zotine | Queen's University | Graduate Student
 
 ### InvariantRing 2+
@@ -98,7 +97,8 @@ Sasha | Zotine | Queen's University | Graduate Student
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
-Patty | Commins | UMN | Graduate Student
+
+Trevor | Karn | UMN | Graduate Student
 Casey | Hill | University of Kentucky | Graduate Student
 Miranda | Moore | UMN | Graduate Student
 Anastasia | Nathanson | UMN | Graduate Student
@@ -131,4 +131,3 @@ Shelby | Cox | University of Michigan | Graduate Student
 Sean | Grate | Auburn University | Graduate Student
 Ethan | Partida | Brown | Graduate Student
 Thomas | Yahl | Texas A&M University | Graduate Student
-
