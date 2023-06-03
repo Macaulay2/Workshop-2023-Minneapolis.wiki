@@ -97,7 +97,6 @@ Sasha | Zotine | Queen's University | Graduate Student
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
-
 Trevor | Karn | UMN | Graduate Student
 Casey | Hill | University of Kentucky | Graduate Student
 Miranda | Moore | UMN | Graduate Student
