@@ -24,13 +24,15 @@ First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Robbie | Angarone | UMN | Graduate Student
 Shiliang | Gao | UIUC | Graduate Student
+Julie | Geraci | University of Nebraska-Lincoln | Graduate Student
 Courtney | George | University of Kentucky | Graduate Student
+Sean | Grate | Auburn University | Graduate Student
 Daoji | Huang | UMN | Postdoc
 Pooja | Joshi | Texas A&M | Graduate Student
 Adam | LaClair | Purdue University | Graduate Student
 Yuyuan | Luo | MIT | Undergraduate Student
 Joe | McDonough | UMN | Graduate Student
-Sean | Grate | Auburn University | Graduate Student
+
 
 
 
