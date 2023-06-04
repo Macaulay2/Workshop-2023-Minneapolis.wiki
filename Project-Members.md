@@ -57,6 +57,7 @@ Anna | Brosowsky | University of Michigan | Graduate Student
 Havi | Ellers | University of Michigan | Graduate Student
 Jiamin | Li | University of Illinois at Chicago | Graduate Student
 Swaraj | Pande | University of Michigan | Graduate Student
+Abraham | Pascoe | University of Kansas | Graduate Student
 Antsa Tantely Fandresena | Rakotondrafara | Clemson University | Graduate Student
 Austyn | Simpson | University of Michigan | Postdoc
 Pedro | Teixeira | Knox College | Professor
@@ -111,7 +112,6 @@ First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Julie | Geraci | University of Nebraska-Lincoln | Graduate Student
 Christopher | O'Neill | San Diego State University | Professor
-Abraham | Pascoe | University of Kansas | Graduate Student
 Ritvik | Ramkumar | Cornell University | Postdoc
 Deepak | Sireeshan | University of Missouri, Kansas City | Graduate Student
 Aleksandra (Ola) | Sobieska | University of Wisconsin - Madison | Postdoc
