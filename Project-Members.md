@@ -108,6 +108,7 @@ Anastasia | Nathanson | UMN | Graduate Student
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Christopher | O'Neill | San Diego State University | Professor
+Michael | Perlman | University of Minnesota | Postdoc
 Ritvik | Ramkumar | Cornell University | Postdoc
 Deepak | Sireeshan | University of Missouri, Kansas City | Graduate Student
 Aleksandra (Ola) | Sobieska | University of Wisconsin - Madison | Postdoc
