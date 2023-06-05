@@ -22,7 +22,6 @@ Gabriel | Ong | Bowdoin College | Undergraduate Student
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
-Robbie | Angarone | UMN | Graduate Student
 Shiliang | Gao | UIUC | Graduate Student
 Courtney | George | University of Kentucky | Gradaute Student
 Julie | Geraci | University of Nebraska-Lincoln | Graduate Student
@@ -32,8 +31,6 @@ Pooja | Joshi | Texas A&M | Graduate Student
 Adam | LaClair | Purdue University | Graduate Student
 Yuyuan | Luo | MIT | Undergraduate Student
 Joe | McDonough | UMN | Graduate Student
-
-
 
 
 ### Brackets and projective geometry
@@ -46,8 +43,6 @@ Colin | Alstad | Clemson University | Graduate Student
 Dalton | Bidleman | Auburn University | Graduate Student
 Jack | Kendrick | University of Washington | Graduate Student
 Michael | Zeng | University of Pennsylvania | Undergraduate Student
-Joy | Zhang | Cornell | Graduate Student
-
 
 
 ### Calculations in prime characteristic
@@ -64,7 +59,6 @@ Abraham | Pascoe | University of Kansas | Graduate Student
 Antsa Tantely Fandresena | Rakotondrafara | Clemson University | Graduate Student
 Austyn | Simpson | University of Michigan | Postdoc
 Pedro | Teixeira | Knox College | Professor
-
 
 
 ### Matrix Factorizations and Dold-Puppe extensions
@@ -118,7 +112,6 @@ Ritvik | Ramkumar | Cornell University | Postdoc
 Deepak | Sireeshan | University of Missouri, Kansas City | Graduate Student
 Aleksandra (Ola) | Sobieska | University of Wisconsin - Madison | Postdoc
 Teresa | Yu | University of Michigan | Graduate Student
-
 
 ### Valuations
 
