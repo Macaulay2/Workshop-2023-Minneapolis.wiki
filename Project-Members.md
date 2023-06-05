@@ -24,7 +24,7 @@ First Name | Last Name | Institution | Status
 -- | -- | -- | --
 Robbie | Angarone | UMN | Graduate Student
 Shiliang | Gao | UIUC | Graduate Student
-Courtney George | University of Kentucky | Gradaute Student
+Courtney | George | University of Kentucky | Gradaute Student
 Julie | Geraci | University of Nebraska-Lincoln | Graduate Student
 Sean | Grate | Auburn University | Graduate Student
 Daoji | Huang | UMN | Postdoc
