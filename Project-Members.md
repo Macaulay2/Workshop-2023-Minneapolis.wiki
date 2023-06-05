@@ -73,7 +73,7 @@ David | Favero | UMN | Professor
 Sasha | Pevzner | UMN | Graduate Student
 Juan | Ramirez | University of Notre Dame | Graduate Student
 Tim | Tribone | University of Utah | Postdoc
-Jacob | Zoromski | University of Notre Dame | Graduate Student
+
 
 ### Differential modules and toric BGG
 
@@ -112,6 +112,7 @@ Ritvik | Ramkumar | Cornell University | Postdoc
 Deepak | Sireeshan | University of Missouri, Kansas City | Graduate Student
 Aleksandra (Ola) | Sobieska | University of Wisconsin - Madison | Postdoc
 Teresa | Yu | University of Michigan | Graduate Student
+Jacob | Zoromski | University of Notre Dame | Graduate Student
 
 ### Valuations
 
