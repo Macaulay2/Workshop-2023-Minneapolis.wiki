@@ -113,7 +113,6 @@ Anastasia | Nathanson | UMN | Graduate Student
 
 First Name | Last Name | Institution | Status
 -- | -- | -- | --
-Julie | Geraci | University of Nebraska-Lincoln | Graduate Student
 Christopher | O'Neill | San Diego State University | Professor
 Ritvik | Ramkumar | Cornell University | Postdoc
 Deepak | Sireeshan | University of Missouri, Kansas City | Graduate Student
