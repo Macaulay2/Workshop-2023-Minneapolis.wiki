@@ -12,6 +12,7 @@ Tom | Hagedorn | The College of New Jersey | Professor
 Tom | Han | University of Pennsylvania | Graduate Student
 Jordy | Lopez Garcia | Texas A&M University | Graduate Student
 Joel | Louwsma | Niagara University | Professor
+Andrew | Tawfeek | University of Washington | Graduate Student
 Gabriel | Ong | Bowdoin College | Undergraduate Student
 
 
@@ -85,7 +86,6 @@ Maya | Banks | University of Wisconsin - Madison | Graduate Student
 Tara | Gomes | UMN | Graduate Student
 Pouya | Layeghi | UMN | Graduate Student
 Prashanth | Sridhar | Auburn University | Postdoc
-Andrew | Tawfeek | University of Washington | Graduate Student
 Eduardo | Torres Davila | UMN | Graduate Student
 Sasha | Zotine | Queen's University | Graduate Student
 
